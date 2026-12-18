@@ -16,8 +16,8 @@ github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.17 h1:inXfHgQeGiUnH15jXcMB5LSHM3F
 github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.17/go.mod h1:JzZN0aie11KugBovlwgPnYGwifevSUdHy8gsCWgoEmU=
 github.com/aws/aws-sdk-go-v2/service/cloudcontrol v1.40.0 h1:rT+nNw6wsFRkx9c/1O4GLgMSZBYltBMbKMgV+DD7zRs=
 github.com/aws/aws-sdk-go-v2/service/cloudcontrol v1.40.0/go.mod h1:T8ax234bXwGyrve6lIeKrKMnQUmMBG4oxusArFwL5t4=
-github.com/aws/aws-sdk-go-v2/service/cloudformation v1.88.1 h1:+mTV8F69Oj4eQZzVuPnpCrabQR6MU5zzon4iiEBdf7w=
-github.com/aws/aws-sdk-go-v2/service/cloudformation v1.88.1/go.mod h1:VoXL15D+wY2rGsOyop/hmdR+bkAj2BWiJh2gVIJkEo0=
+github.com/aws/aws-sdk-go-v2/service/cloudformation v1.89.0 h1:DRlUUFZFvmCrgsdUHU+T9kU9zOAz5may5cuIwBpTNqE=
+github.com/aws/aws-sdk-go-v2/service/cloudformation v1.89.0/go.mod h1:A9zS8Qk8fRW2BaPBVDYJs9wAwfqW05zVbG3FhcFssbQ=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.29 h1:1FLpyiKvWlXXHT7nf0nTIClHeoomoeo0QZU+9fUL6Fw=
 github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.29/go.mod h1:vQfHGK4MWl8Z8dd7x9teEGMBTYG0QvSszARQyCkZKyE=
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.17 h1:XZfRtvaYE+ZPpVzr4JPmmyREWXhSADq8OoPO4gj+Yi8=
