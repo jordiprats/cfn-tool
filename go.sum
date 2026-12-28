@@ -1,7 +1,7 @@
 github.com/Azure/go-ansiterm v0.0.0-20250102033503-faa5f7b0171c h1:udKWzYgxTojEKWjV8V+WSxDXJ4NFATAsZjh8iIbsQIg=
 github.com/Azure/go-ansiterm v0.0.0-20250102033503-faa5f7b0171c/go.mod h1:xomTg63KZ2rFqZQzSB4Vz2SUXa1BpHTVz9L5PTmPC4E=
-github.com/aws/aws-sdk-go-v2 v1.51.1 h1:o3MZY/n+xd3EEGbe2gWho624rrtmNHIVAvWd6Mw0tvU=
-github.com/aws/aws-sdk-go-v2 v1.51.1/go.mod h1:ILWYzcI7WQOf7NlSivEDCPFAwKC/hQe0p/OxP0rNDvM=
+github.com/aws/aws-sdk-go-v2 v1.51.2 h1:qctFgj+9zkrTcCOqHm5ZlrXToyVXLPUYF2uFSO4ZGfY=
+github.com/aws/aws-sdk-go-v2 v1.51.2/go.mod h1:w2QxbADxvPZZyTa2RUgI+/pPbAHdp6q9fi5tDcNVIEE=
 github.com/aws/aws-sdk-go-v2/config v1.34.2 h1:1yEq/5Sxn8HRQVPgi6Vv/JrwCBnT7nzE0k+Khg7JlRw=
 github.com/aws/aws-sdk-go-v2/config v1.34.2/go.mod h1:1E/YmvWrK1iKwe3Yrdt7wp/Br3hUpuUPq9LyrlWXD4k=
 github.com/aws/aws-sdk-go-v2/credentials v1.22.2 h1:UlcYB+/AwazPm4zOwD2kedrXbQbDpo6CBhQuEEepfsM=
